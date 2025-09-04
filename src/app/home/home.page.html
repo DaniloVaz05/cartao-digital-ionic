@@ -1,7 +1,7 @@
 <ion-header [translucent]="true">
   <ion-toolbar>
     <ion-title>
-      Blank
+      Cartão de Identificção
     </ion-title>
   </ion-toolbar>
 </ion-header>
@@ -9,12 +9,26 @@
 <ion-content [fullscreen]="true">
   <ion-header collapse="condense">
     <ion-toolbar>
-      <ion-title size="large">Blank</ion-title>
+      <ion-title size="large">Cartão Digital</ion-title>
     </ion-toolbar>
   </ion-header>
 
-  <div id="container">
-    <strong>Ready to create an app?</strong>
-    <p>Start with Ionic <a target="_blank" rel="noopener noreferrer" href="https://ionicframework.com/docs/components">UI Components</a></p>
+  <div class="container">
+    <div class="card">
+      <div class="photo-container">
+        <img src="../../assets/images/Danilo.jpeg" alt="Foto do Perfil" class="profile-photo">
+      </div>
+      
+      <div class="info-container">
+        <h1 class="name">Danilo Fermiano Borges</h1>
+        <p class="code">Código da Turma: ADS-2025.2</p>
+        <p class="course">Programação Móvel</p>
+      </div>
+      
+      <ion-button expand="block" fill="solid" color="primary" (click)="irParaSobre()">
+        <ion-icon name="information-circle" slot="start"></ion-icon>
+        Mais informações
+      </ion-button>
+    </div>
   </div>
 </ion-content>

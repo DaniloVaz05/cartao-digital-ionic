@@ -1,0 +1,43 @@
+<ion-header [translucent]="true">
+  <ion-toolbar>
+    <ion-title>Sobre</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content [fullscreen]="true">
+  <ion-header collapse="condense">
+    <ion-toolbar>
+      <ion-title size="large">Sobre</ion-title>
+    </ion-toolbar>
+  </ion-header>
+
+  <div class="container">
+    <div class="content">
+      <h2>Sobre Mim</h2>
+      <p>
+        Olá! Meu nome é Danilo e sou um entusiasta da programação. 
+        Este projeto é um exemplo prático do que aprendi no módulo de Programação Móvel, 
+        focando em desenvolvimento web com Ionic.
+      </p>
+      <p>
+        Minha jornada na programação tem sido incrível, e estou sempre buscando novos desafios 
+        e tecnologias para aprimorar minhas habilidades. A criação deste cartão digital 
+        foi uma ótima oportunidade para aplicar conceitos de mobile que aprendi até agora.
+      </p>
+      <p>
+        Neste trabalho, pude explorar:
+      </p>
+      <ul>
+        <li>A criação de interfaces de usuário intuitivas</li>
+        <li>A implementação de rotas e navegação entre telas</li>
+        <li>A utilização de componentes do Ionic Framework</li>
+        <li>Princípios de design responsivo para diferentes dispositivos</li>
+      </ul>
+    </div>
+    
+    <ion-button expand="block" fill="solid" color="primary" (click)="voltarHome()">
+      <ion-icon name="arrow-back" slot="start"></ion-icon>
+      Voltar
+    </ion-button>
+  </div>
+</ion-content>
